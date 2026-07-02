@@ -1,7 +1,7 @@
 {
-    "units": "metric",
-    "coding_language": "grid framework",
-    "communication_style": "detailed",
+    "units": "fahrenheit",
+    "coding_language": "javascript",
+    "communication_style": "casual",
     "name": "Crayons6644",
     "timezone": "Eastern Time Zone",
     "custom": {}
