@@ -1,4 +1,11 @@
+# Secrets
 .env
+
+# Python
 __pycache__/
 *.pyc
-profiles/*/*.md
+
+# Profiles — ignore all personal profile data, keep only the example template
+profiles/
+!profiles/example/
+!profiles/example/**

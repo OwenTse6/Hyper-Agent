@@ -1,6 +1,10 @@
 # AI Companion Bot
 
-A locally-run Discord AI companion powered by [Ollama](https://ollama.com). The bot maintains a persistent personality profile, long-term memory, user preferences, and an optional Socratic "rubber duck" mentoring mode.
+Ever wanted a Discord bot that actually feels like *your* assistant — not a generic chatbot? This is a fully self-hosted AI companion that runs entirely on your own machine using [Ollama](https://ollama.com), so your conversations never leave your computer.
+
+You start from a blank slate and interview the bot to define its name, personality, and how it should talk to you. From there it builds up a persistent memory of your conversations, quietly learns your preferences over time, and checks in on you when you go idle — in whatever character voice you gave it. It can search the web for real-time information, read your clipboard when relevant, and even switch into a Socratic "rubber duck" mode that helps you think through problems instead of just handing you answers.
+
+Everything — the personality, the memory, the heartbeat behaviour, the idle timing — is configurable through a single `.env` file and a profile folder. No cloud subscriptions, no data sent to third parties, no ads. Just a local model and a bot that feels like it's actually yours.
 
 ---
 
